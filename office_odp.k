@@ -1,7 +1,7 @@
 namespace office_odp;
 
 import std;
-import .internal.core;
+import .internal.office_odp_core;
 
 struct OdpDeck {
     ok:          bool = false,
@@ -24,5 +24,5 @@ fn read_deck(pages: i64, width_mm: i64, height_mm: i64, has_3d_scene: bool) -> O
     if pages <= 0 || width_mm <= 0 || height_mm <= 0 {
         return OdpDeck { ok: false, rc: 1, .. };
     }
-    return OdpDeck { ok: true, rc: 0, pages: pages, aspect_x100: core::aspect_x100(width_mm, height_mm) };
+    return OdpDeck { ok: true, rc: 0, pages: pages, aspect_x100: office_odp_core::aspect_x100(width_mm, height_mm) };
 }
