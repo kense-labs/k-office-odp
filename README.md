@@ -1,6 +1,6 @@
 # k-office-odp
 
-K1386 · 开放演示格式 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1386 · 开放演示格式 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 OpenDocument 演示文稿（ODP）页面框架解析器，校验演示页数、画布宽高比与不支持的 3D 场景标记。
 
@@ -11,7 +11,7 @@ OpenDocument 演示文稿（ODP）页面框架解析器，校验演示页数、�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import office_odp;`：
 
 ```sh
-k add kense-labs/k-office-odp --version "^0.1.0"
+k add kense-labs/k-office-odp --version "^0.1.1"
 k lock
 k audit
 ```
