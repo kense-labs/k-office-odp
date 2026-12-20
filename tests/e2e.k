@@ -11,5 +11,9 @@ fn main() {
 
     let zero = office_odp::read_deck(0, 320, 180, false);
     assert(!zero.ok && zero.rc == 1);
+    assert(office_odp::odp_diagnostic(0) == "ok");
+    assert(office_odp::odp_diagnostic(1) == "invalid_odp_page_geometry");
+    assert(office_odp::odp_diagnostic(2) == "unsupported_odp_3d_scene");
+    assert(office_odp::odp_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
