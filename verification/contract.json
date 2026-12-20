@@ -1,0 +1,8 @@
+{
+  "scope": "OpenDocument 演示文稿（ODP）页面框架解析器，校验演示页数、画布宽高比与不支持的 3D 场景标记。",
+  "domain": "页数、宽高与 3D 扩展标记共 48 组 ODP 演示文档验证。",
+  "mutant": [
+    "    if has_3d_scene {",
+    "    if false {"
+  ]
+}
